@@ -26,3 +26,10 @@ A good fraction of publicly available CMB data uses the [HEALPix](https://healpi
 
 High-resolution CMB maps tend to be provided in various rectangular pixelization formats. The Python package that lets you work with such maps is [pixell](https://github.com/simonsobs/pixell).
 
+Here are some resources to get started with `pixell`:
+1. [Video tutorial on pixell](https://www.youtube.com/watch?v=Q90mUNB5-BU)
+2. [pixell Usage Guide](https://pixell.readthedocs.io/en/latest/usage.html)
+3. [pixell tutorial Python Jupyter notebooks](https://github.com/simonsobs/pixell_tutorials/)
+4. [Analyzing real ACT data using pixell](https://github.com/ACTCollaboration/DR4_DR5_Notebooks)
+
+
