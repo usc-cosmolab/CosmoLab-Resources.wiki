@@ -18,6 +18,8 @@ Once you're comfortable (1) using Python and numpy and (2) understand core conce
 
 Jeff McMahon, Renee Hlozek and collaborators have set up a series of Python Jupyter notebooks ["CMB Analysis Summer School"](https://github.com/jeffmcm1977/CMBAnalysis_SummerSchool/) that walk you through various concepts in CMB analysis ranging from simulations of Gaussian random fields and point sources to power spectra, map-making and gravitational lensing. Work through the exercises at least once!
 
+A good resource to work through in parallel is [Kendricks Smith's notes on Fourier transforms](https://github.com/kmsmith137/fourier_transform_notes). 
+
 ## CMB analysis: working with Planck and WMAP data using healpy
 
 A good fraction of publicly available CMB data uses the [HEALPix](https://healpix.jpl.nasa.gov/) data format. The Python package that lets you work with HEALPix maps, `healpy`, is an essential tool for CMB analysts. See the [healpy tutorial here](https://healpy.readthedocs.io/en/latest/tutorial.html).
@@ -32,4 +34,21 @@ Here are some resources to get started with `pixell`:
 3. [pixell tutorial Python Jupyter notebooks](https://github.com/simonsobs/pixell_tutorials/)
 4. [Analyzing real ACT data using pixell](https://github.com/ACTCollaboration/DR4_DR5_Notebooks)
 
+## Other CMB resources of general interest
+
+The following are additional software you will need when analyzing the CMB:
+1. Making theory predictions using Boltzmann codes: [CAMB for Python](https://camb.readthedocs.io/en/latest/)  and [CLASS for Python](https://github.com/lesgourg/class_public/wiki/Python-wrapper)
+2. MCMC sampling for cosmological datasets with [Cobaya](https://cobaya.readthedocs.io/en/latest/)
+3. [Generic MCMC sampling with Cobaya](https://github.com/msyriac/stats-crash-course/tree/master/cobaya)
+
+## Advanced resources
+
+These tools, resources and papers are for specialists working in specific areas:
+1. Accurate two-point power spectrum estimation with [NaMaster for Python](https://github.com/msyriac/stats-crash-course/tree/master/cobaya) | [Reference on pseudo-Cl estimation](https://arxiv.org/abs/1809.09603)
+2. Flat-sky CMB lensing reconstruction in Python with [symlens](https://symlens.readthedocs.io/en/latest/)
+3. Kendrick Smith's problems in [statistical cosmology, including CMB lensing](https://github.com/kmsmith137/statistical_cosmology_problems)
+4. Curved-sky CMB lensing reconstruction in Python with [falafel](https://github.com/simonsobs/falafel)
+5. An important paper on CMB lensing reconstruction: [Hu, Okamoto, 2001](https://arxiv.org/abs/astro-ph/0111606)
+6. The Planck 2018 CMB lensing reconstruction paper: [PL2018](https://arxiv.org/abs/1807.06210)
+7. An important paper on cluster-scale CMB lensing reconstruction: [Hu, DeDeo, Vale 2007](https://arxiv.org/abs/astro-ph/0701276)
 
