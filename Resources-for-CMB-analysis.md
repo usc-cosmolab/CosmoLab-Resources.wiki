@@ -1,4 +1,4 @@
-## Python and numpy
+# Python and numpy
 
 CMB maps are always stored as arrays and are accessed using tools that are generally developed with interfaces in Python. It is therefore extremely important to know how to use `numpy`, the main library for working with multi-dimensional arrays in Python.
 
@@ -6,7 +6,9 @@ Chapter 2 of this online book is a good way to learn `numpy`:  [ Python Data Sci
 
 The other chapters should be useful too!
 
-## CMB analysis: background theory
+# CMB analysis
+
+## Background theory
 
 You will want to get an overview of recent progress in measuring and interpreting the cosmic microwave background in the broader context of cosmology. I really like this report ["Recent discoveries from the cosmic microwave background: a review of recent progress"](https://iopscience.iop.org/article/10.1088/1361-6633/aa94d5) by Suzanne Staggs, Jo Dunkley and Lyman Page.
 
@@ -41,7 +43,7 @@ The following are additional software you will need when analyzing the CMB:
 2. MCMC sampling for cosmological datasets with [Cobaya](https://cobaya.readthedocs.io/en/latest/)
 3. [Generic MCMC sampling with Cobaya](https://github.com/msyriac/stats-crash-course/tree/master/cobaya)
 
-## Advanced resources
+# Advanced resources
 
 These tools, resources and papers are for specialists working in specific areas:
 1. Accurate two-point power spectrum estimation with [NaMaster for Python](https://github.com/msyriac/stats-crash-course/tree/master/cobaya) | [Reference on pseudo-Cl estimation](https://arxiv.org/abs/1809.09603)
