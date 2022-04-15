@@ -18,3 +18,11 @@ Once you're comfortable (1) using Python and numpy and (2) understand core conce
 
 Jeff McMahon, Renee Hlozek and collaborators have set up a series of Python Jupyter notebooks ["CMB Analysis Summer School"](https://github.com/jeffmcm1977/CMBAnalysis_SummerSchool/) that walk you through various concepts in CMB analysis ranging from simulations of Gaussian random fields and point sources to power spectra, map-making and gravitational lensing. Work through the exercises at least once!
 
+## CMB analysis: working with Planck and WMAP data using healpy
+
+A good fraction of publicly available CMB data uses the [HEALPix](https://healpix.jpl.nasa.gov/) data format. The Python package that lets you work with HEALPix maps, `healpy`, is an essential tool for CMB analysts. See the [healpy tutorial here](https://healpy.readthedocs.io/en/latest/tutorial.html).
+
+## CMB analysis: working with high-resolution ACT and SPT data
+
+High-resolution CMB maps tend to be provided in various rectangular pixelization formats. The Python package that lets you work with such maps is [pixell](https://github.com/simonsobs/pixell).
+
